@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Historia · A ti, mi Shariz Jared</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Nunito:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --fresa: #d94e82;
+            --fresa-oscuro: #9e2756;
+            --chicle: #ffe6f0;
+            --texto: #3d222c;
+            --texto-suave: #754a5b;
+            --borde: rgba(217, 78, 130, 0.24);
+        }
+        * {
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Nunito', 'Segoe UI', sans-serif;
+            background:
+                radial-gradient(circle at 12% 8%, #ffdce9 0%, transparent 45%),
+                radial-gradient(circle at 88% 18%, #ffe8f3 0%, transparent 45%),
+                radial-gradient(circle at 50% 85%, #fce1ee 0%, transparent 50%),
+                linear-gradient(180deg, #fff6fa 0%, #ffe6f1 55%, #fbd6e7 100%);
+            color: var(--texto);
+            margin: 0;
+            padding: 26px 16px 56px 16px;
+            line-height: 1.7;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        .fondo-animado {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+        .flotante {
+            position: absolute;
+            bottom: -40px;
+            color: rgba(217, 78, 130, 0.28);
+            animation: subirFlotando linear infinite;
+            user-select: none;
+        }
+        .flotante:nth-child(1) { left: 7%; font-size: 1.15rem; animation-duration: 13s; animation-delay: 0s; }
+        .flotante:nth-child(2) { left: 20%; font-size: 1.45rem; animation-duration: 16s; animation-delay: 3s; }
+        .flotante:nth-child(3) { left: 36%; font-size: 1rem; animation-duration: 12s; animation-delay: 5s; }
+        .flotante:nth-child(4) { left: 54%; font-size: 1.35rem; animation-duration: 15s; animation-delay: 2s; }
+        .flotante:nth-child(5) { left: 72%; font-size: 1.05rem; animation-duration: 14s; animation-delay: 6s; }
+        .flotante:nth-child(6) { left: 88%; font-size: 1.4rem; animation-duration: 17s; animation-delay: 1s; }
+        .flotante:nth-child(7) { left: 45%; font-size: 1.1rem; animation-duration: 15s; animation-delay: 4s; }
+
+        .corazon-toque {
+            position: fixed;
+            pointer-events: none;
+            z-index: 999;
+            font-size: 1.25rem;
+            color: #e04f85;
+            transform: translate(-50%, -50%);
+            animation: brotarCorazon 0.95s ease-out forwards;
+            user-select: none;
+        }
+
+        @keyframes brotarCorazon {
+            0% {
+                opacity: 1;
+                transform: translate(-50%, -50%) scale(0.6);
+            }
+            100% {
+                opacity: 0;
+                transform: translate(-50%, -115px) scale(1.35);
+            }
+        }
+
+        @keyframes subirFlotando {
+            0% {
+                transform: translateY(0) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.88;
+            }
+            50% {
+                transform: translateY(-52vh) translateX(15px) rotate(12deg);
+            }
+            85% {
+                opacity: 0.72;
+            }
+            100% {
+                transform: translateY(-108vh) translateX(-14px) rotate(-10deg);
+                opacity: 0;
+            }
+        }
+
+        @keyframes latidoSuave {
+            0%, 100% { transform: scale(1) rotate(-3deg); }
+            50% { transform: scale(1.15) rotate(4deg); }
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 580px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            padding: 20px 14px 10px 14px;
+        }
+        .moño-top {
+            font-size: 2.1rem;
+            display: inline-block;
+            animation: latidoSuave 2.8s ease-in-out infinite;
+            margin-bottom: 6px;
+        }
+        .sello {
+            display: block;
+            width: fit-content;
+            margin: 0 auto 12px auto;
+            font-size: 0.74em;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: var(--fresa-oscuro);
+            background: rgba(255, 255, 255, 0.9);
+            border: 1.5px dashed var(--borde);
+            padding: 6px 16px;
+            border-radius: 999px;
+            box-shadow: 0 6px 16px rgba(217, 78, 130, 0.12);
+        }
+        h1 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            color: var(--fresa-oscuro);
+            font-size: 2.9em;
+            font-weight: 600;
+            margin: 0 0 10px 0;
+            line-height: 1.1;
+            text-shadow: 0 2px 12px rgba(255, 255, 255, 0.95);
+        }
+        .subtitulo {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-style: italic;
+            color: var(--texto-suave);
+            font-size: 1.25em;
+            line-height: 1.45;
+            margin: 0 auto;
+            max-width: 490px;
+        }
+        .tabs {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 22px 0 26px 0;
+            flex-wrap: wrap;
+        }
+        .tab-btn {
+            background: rgba(255, 255, 255, 0.92);
+            color: var(--fresa-oscuro);
+            border: 1.5px solid var(--borde);
+            padding: 10px 18px;
+            border-radius: 999px;
+            font-size: 0.9em;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.24s ease;
+            box-shadow: 0 4px 12px rgba(217, 78, 130, 0.09);
+        }
+        .tab-btn:hover {
+            background: #fff;
+            transform: translateY(-2px);
+        }
+        .tab-btn.active {
+            background: linear-gradient(135deg, #ff7eb3, var(--fresa));
+            color: #fff;
+            border-color: transparent;
+            box-shadow: 0 8px 20px rgba(217, 78, 130, 0.32);
+        }
+        .tab-panel {
+            display: none;
+        }
+        .tab-panel.active {
+            display: block;
+            animation: aparecer 0.4s ease;
+        }
+        @keyframes aparecer {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .card {
+            background: rgba(255, 252, 254, 0.96);
+            border: 2px solid rgba(255, 255, 255, 0.95);
+            outline: 1.5px solid var(--borde);
+            border-radius: 26px;
+            padding: 15px 15px 14px 15px;
+            margin-bottom: 24px;
+            box-shadow: 0 14px 30px rgba(217, 78, 130, 0.13);
+            transition: transform 0.28s ease, box-shadow 0.28s ease;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 36px rgba(217, 78, 130, 0.2);
+        }
+        .card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 11px;
+            padding: 0 4px;
+        }
+        .badge {
+            background: var(--chicle);
+            color: var(--fresa-oscuro);
+            border: 1px solid var(--borde);
+            padding: 4px 13px;
+            border-radius: 999px;
+            font-size: 0.78em;
+            font-weight: 700;
+        }
+        .corazon-pulso {
+            color: var(--fresa);
+            font-size: 1.05em;
+            animation: latidoSuave 2.4s ease-in-out infinite;
+        }
+        .media-frame {
+            border-radius: 20px;
+            overflow: hidden;
+            background: #241118;
+            box-shadow: 0 8px 20px rgba(158, 39, 86, 0.15);
+        }
+        .media-item {
+            width: 100%;
+            max-height: 510px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+        .card:hover .media-item {
+            transform: scale(1.015);
+        }
+        .detalle-amor {
+            margin-top: 11px;
+            padding-top: 9px;
+            border-top: 1px dashed rgba(217, 78, 130, 0.2);
+            text-align: center;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-style: italic;
+            font-size: 1.12em;
+            color: var(--texto-suave);
+        }
+        .mensaje-vacio {
+            text-align: center;
+            color: var(--texto-suave);
+            margin: 10px 0;
+        }
+        .cta-carta {
+            text-align: center;
+            margin: 28px 0 10px 0;
+        }
+        .btn-ir-carta {
+            background: linear-gradient(135deg, #ff7eb3, var(--fresa));
+            color: #fff;
+            border: none;
+            padding: 14px 26px;
+            border-radius: 999px;
+            font-size: 0.95em;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 10px 24px rgba(217, 78, 130, 0.32);
+            transition: transform 0.2s ease;
+        }
+        .btn-ir-carta:hover {
+            transform: translateY(-2px) scale(1.02);
+        }
+        .hoja-carta {
+            position: relative;
+            background: linear-gradient(180deg, #ffffff 0%, #fff4f9 100%);
+            border: 2px solid rgba(255, 255, 255, 0.95);
+            outline: 1.5px solid var(--borde);
+            border-top: 5px solid var(--fresa);
+            border-radius: 26px;
+            padding: 32px 24px 28px 24px;
+            box-shadow: 0 16px 36px rgba(217, 78, 130, 0.15);
+        }
+        .comilla-decorativa {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 3.4em;
+            line-height: 0.6;
+            color: rgba(217, 78, 130, 0.28);
+            text-align: center;
+            margin-bottom: 10px;
+            user-select: none;
+        }
+        .hoja-carta h2 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            color: var(--fresa-oscuro);
+            font-size: 2.15em;
+            font-weight: 600;
+            text-align: center;
+            margin: 0 0 8px 0;
+            line-height: 1.15;
+        }
+        .hoja-sub {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            text-align: center;
+            font-style: italic;
+            color: var(--texto-suave);
+            font-size: 1.18em;
+            margin: 0 0 24px 0;
+            padding-bottom: 18px;
+            border-bottom: 1.5px dashed var(--borde);
+        }
+        .hoja-carta p {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            margin: 0 0 16px 0;
+            color: var(--texto);
+            font-size: 1.25em;
+            line-height: 1.62;
+            text-align: left;
+        }
+        .hoja-carta strong {
+            color: var(--fresa-oscuro);
+            font-weight: 600;
+        }
+        .cierre-carta {
+            margin-top: 22px;
+            padding-top: 16px;
+            border-top: 1.5px dashed var(--borde);
+            text-align: center;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-style: italic;
+            font-size: 1.25em;
+            color: var(--fresa-oscuro);
+        }
+        .musica-box {
+            background: rgba(255, 255, 255, 0.94);
+            border: 1.5px solid var(--borde);
+            border-radius: 22px;
+            padding: 14px 18px;
+            margin-top: 28px;
+            box-shadow: 0 10px 24px rgba(217, 78, 130, 0.13);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+        .musica-info {
+            font-size: 0.9em;
+            color: var(--texto-suave);
+        }
+        .btn-musica {
+            background: linear-gradient(135deg, #ff7eb3, var(--fresa));
+            color: #fff;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 999px;
+            font-size: 0.88em;
+            font-weight: 700;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+        .btn-musica:hover {
+            background: var(--fresa-oscuro);
+        }
+        footer {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 0.86em;
+            color: var(--texto-suave);
+        }
+        .btn-arriba {
+            background: transparent;
+            border: none;
+            color: var(--fresa-oscuro);
+            font-size: 0.88em;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 8px;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="fondo-animado" aria-hidden="true">
+        <span class="flotante">♥</span>
+        <span class="flotante">🎀</span>
+        <span class="flotante">✧</span>
+        <span class="flotante">♡</span>
+        <span class="flotante">♥</span>
+        <span class="flotante">🎀</span>
+        <span class="flotante">♥</span>
+    </div>
+
+    <div class="container" id="inicio">
+        <header>
+            <div class="moño-top">🎀</div>
+            <div class="sello">Con todo mi corazón · ♥</div>
+            <h1>Nuestra Historia</h1>
+            <p class="subtitulo">A ti, mi Shariz Jared. Si algún día olvidas cuánto te amé, vuelve a leer nuestra historia.</p>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab-btn active" type="button" onclick="cambiarPestana('recuerdos', this)">
+                🎀 Nuestros Recuerdos
+            </button>
+            <button class="tab-btn" type="button" onclick="cambiarPestana('carta', this)">
+                💌 Para ti, Shariz
+            </button>
+        </nav>
+
+        <section id="tab-recuerdos" class="tab-panel active">
+            
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #01</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM (1).jpeg" alt="Recuerdo 1 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Eres mi pensamiento favorito 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #02</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM (10).jpeg" alt="Recuerdo 2 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Gracias por cada sonrisa tuya ✧ ♡</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #03</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM (11).jpeg" alt="Recuerdo 3 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Mi lugar seguro siempre será a tu lado ♥ 🎀</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #04</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM (12).jpeg" alt="Recuerdo 4 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Cada instante contigo me enamora más ♡ ✧</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #05</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM (13).jpeg" alt="Recuerdo 5 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Contigo todo tiene más luz 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #06</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM (2).jpeg" alt="Recuerdo 6 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Eres mi pensamiento favorito 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #07</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM (3).jpeg" alt="Recuerdo 7 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Gracias por cada sonrisa tuya ✧ ♡</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #08</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM (4).jpeg" alt="Recuerdo 8 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Mi lugar seguro siempre será a tu lado ♥ 🎀</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #09</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM (5).jpeg" alt="Recuerdo 9 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Cada instante contigo me enamora más ♡ ✧</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #10</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM (6).jpeg" alt="Recuerdo 10 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Contigo todo tiene más luz 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #11</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM (7).jpeg" alt="Recuerdo 11 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Eres mi pensamiento favorito 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #12</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM (8).jpeg" alt="Recuerdo 12 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Gracias por cada sonrisa tuya ✧ ♡</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #13</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM (9).jpeg" alt="Recuerdo 13 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Mi lugar seguro siempre será a tu lado ♥ 🎀</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #14</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.31.30 PM.jpeg" alt="Recuerdo 14 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Cada instante contigo me enamora más ♡ ✧</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #15</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.12 PM (4).jpeg" alt="Recuerdo 15 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Contigo todo tiene más luz 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #16</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.12 PM (6).jpeg" alt="Recuerdo 16 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Eres mi pensamiento favorito 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #17</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.12 PM.jpeg" alt="Recuerdo 17 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Gracias por cada sonrisa tuya ✧ ♡</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #18</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.13 PM (1).jpeg" alt="Recuerdo 18 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Mi lugar seguro siempre será a tu lado ♥ 🎀</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #19</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.13 PM (2).jpeg" alt="Recuerdo 19 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Cada instante contigo me enamora más ♡ ✧</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #20</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.13 PM (3).jpeg" alt="Recuerdo 20 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Contigo todo tiene más luz 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #21</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.13 PM (4).jpeg" alt="Recuerdo 21 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Eres mi pensamiento favorito 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #22</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.13 PM (5).jpeg" alt="Recuerdo 22 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Gracias por cada sonrisa tuya ✧ ♡</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #23</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.13 PM (6).jpeg" alt="Recuerdo 23 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Mi lugar seguro siempre será a tu lado ♥ 🎀</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #24</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.13 PM (7).jpeg" alt="Recuerdo 24 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Cada instante contigo me enamora más ♡ ✧</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #25</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.13 PM.jpeg" alt="Recuerdo 25 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Contigo todo tiene más luz 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #26</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.14 PM (1).jpeg" alt="Recuerdo 26 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Eres mi pensamiento favorito 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #27</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.14 PM (3).jpeg" alt="Recuerdo 27 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Gracias por cada sonrisa tuya ✧ ♡</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #28</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.14 PM (4).jpeg" alt="Recuerdo 28 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Mi lugar seguro siempre será a tu lado ♥ 🎀</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #29</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.14 PM (5).jpeg" alt="Recuerdo 29 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Cada instante contigo me enamora más ♡ ✧</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #30</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.14 PM (6).jpeg" alt="Recuerdo 30 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Contigo todo tiene más luz 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #31</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.14 PM.jpeg" alt="Recuerdo 31 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Eres mi pensamiento favorito 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #32</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.15 PM (1).jpeg" alt="Recuerdo 32 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Gracias por cada sonrisa tuya ✧ ♡</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #33</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.15 PM (2).jpeg" alt="Recuerdo 33 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Mi lugar seguro siempre será a tu lado ♥ 🎀</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #34</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.15 PM (3).jpeg" alt="Recuerdo 34 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Cada instante contigo me enamora más ♡ ✧</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Recuerdo #35</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            <img class="media-item" src="recuerdos/WhatsApp Image 2026-12-06 at 2.39.15 PM.jpeg" alt="Recuerdo 35 con Shariz" loading="lazy">
+        </div>
+        <div class="detalle-amor">Contigo todo tiene más luz 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Video #36</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            
+        <video class="media-item" controls playsinline preload="metadata">
+            <source src="recuerdos/WhatsApp Video 2026-12-06 at 2.33.04 PM.mp4" type="video/mp4">
+            Tu navegador no soporta este video.
+        </video>
+        
+        </div>
+        <div class="detalle-amor">Eres mi pensamiento favorito 🎀 ♥</div>
+    </article>
+    
+    <article class="card">
+        <div class="card-top">
+            <span class="badge">🎀 Video #37</span>
+            <span class="corazon-pulso">♥</span>
+        </div>
+        <div class="media-frame">
+            
+        <video class="media-item" controls playsinline preload="metadata">
+            <source src="recuerdos/WhatsApp Video 2026-12-06 at 2.39.12 PM.mp4" type="video/mp4">
+            Tu navegador no soporta este video.
+        </video>
+        
+        </div>
+        <div class="detalle-amor">Gracias por cada sonrisa tuya ✧ ♡</div>
+    </article>
+    
+            <div class="cta-carta">
+                <button class="btn-ir-carta" type="button" onclick="abrirCartaDesdeAbajo()">
+                    Leer lo que escribí para ti 💌
+                </button>
+            </div>
+        </section>
+
+        <section id="tab-carta" class="tab-panel">
+            <article class="hoja-carta">
+                <div class="comilla-decorativa">“</div>
+                <h2>A ti, mi Shariz Jared</h2>
+                <p class="hoja-sub">Si algún día olvidas cuánto te amé, vuelve a leer nuestra historia.</p>
+                <p>No sé en qué momento exacto Dios decidió cruzar nuestros caminos. Quizás fue mucho antes de aquel primer mensaje, antes de aquella pregunta lanzada al aire en TikTok, antes de que dos personas que trabajaban en el mismo banco descubrieran que tenían algo más en común que un lugar de trabajo.</p>
+<p>Quién diría que una simple respuesta terminaría convirtiéndose en mi conversación favorita, que una solicitud de amistad se convertiría en una historia, y que un número de teléfono sería la primera puerta hacia la persona con la que hoy sueño compartir mi vida.</p>
+<p>Y entonces llegó aquel 25 de diciembre de 2025.</p>
+<p>Mientras el mundo celebraba la Navidad, yo estaba intentando conseguir algo que ningún regalo podía comprar: una oportunidad contigo.</p>
+<p>Te invité a salir. Recuerdo que aceptaste con miedo, quizás sin imaginar todo lo que había detrás de aquel hombre que te decía, con tanta seguridad, que sería el hombre con quien te quedarías toda la vida; que ya no tendrías que salir con nadie más, porque mi intención era amarte tanto que no necesitarías buscar ese amor en otra persona.</p>
+<p>Te prometí amarte de una manera tan bonita que las heridas de tu pasado dejaran de doler. No porque pudiera borrar lo que habías vivido, sino porque quería demostrarte que también existía un amor capaz de cuidarte, respetarte y hacerte sentir segura.</p>
+<p>Y aunque no sabía todo lo que nos esperaba, tenía algo muy claro: quería ser el hombre con quien eligieras compartir tu vida.</p>
+<p>Nuestra primera cita tenía como destino la playa, pero el destino, que a veces tiene maneras extrañas de escribir las historias, terminó llevándonos a Habich, cerca de mi casa.</p>
+<p>Y allí, entre conversaciones y unas alitas, comenzó algo que ninguno de los dos podía imaginar hasta dónde llegaría.</p>
+<p>Aquella noche me atreví a robarte un beso.</p>
+<p>Quizás para ti fue solamente un beso inesperado, pero para mí fue el comienzo de un sentimiento que todavía hoy intento explicar con palabras.</p>
+<p>Al día siguiente volvimos a vernos. Esta vez me regalaste algo mucho más grande que un beso correspondido: me permitiste conocerte un poquito más. Me contaste tu historia, me mostraste partes de tu corazón y entendí que no quería ser alguien que llegara a tu vida para dejar más heridas.</p>
+<p>Quería cuidarte.</p>
+<p>Me prometí esforzarme por hacerte feliz, proteger tu corazón y demostrarte que el amor también puede ser un lugar donde descansar.</p>
+<p>Y así comenzó nuestra historia, mi niña.</p>
+<p>Una historia que tiene su propia canción: <em>Wonderwall</em>.</p>
+<p>Cada vez que suena, quisiera que el mundo se detuviera un instante y nos devolviera a todos esos momentos en los que bastaba tenerte cerca para sentir que todo estaba bien.</p>
+<p>Todavía recuerdo mi cumpleaños, cuando llegaste a mi vida con aquellas zapatillas que tanto quería. Quizás para otros era un regalo, pero para mí era mucho más: era saber que alguien había pensado en mí, que alguien había querido hacerme feliz.</p>
+<p>Y cómo olvidar tu cumpleaños...</p>
+<p>Por primera vez llevé mariachis para una mujer. Quería verte sonreír, sorprenderte y hacerte sentir protagonista de un día que merecía ser inolvidable. Preparé una celebración hermosa, con J-Hope, tu artista favorito de BTS, porque quería que por un momento todo lo que te gusta, todo lo que te hace feliz y todo lo que eres estuviera presente.</p>
+<p>Si pudiera volver a vivir ese día, volvería a organizarlo todo, solamente para contemplar otra vez esa sonrisa tuya.</p>
+<p>Esa sonrisa que tanto amo.</p>
+<p>Porque sí, mi amor, también amo tus berrinches, tus caprichos, esa manera tan tuya de ser una niñita engreída que a veces me hace renegar y que, al mismo tiempo, me hace querer abrazarte todavía más.</p>
+<p>No quiero que pierdas esa parte de ti. No quiero que la vida te quite esa espontaneidad, esa dulzura ni esa niña que llevas dentro.</p>
+<p>Le pido a Dios que cuide tu corazón siempre, incluso en aquellos momentos en los que yo no sepa encontrar las palabras correctas para hacerlo.</p>
+<p>Fuiste la primera mujer que llevé a mi casa, la primera a quien mi familia recibió con cariño, la primera que hizo que mi hogar también fuera el suyo. Porque desde que llegaste, nunca quise que te sintieras como una visita, sino como parte de mi familia. Quería que supieras que allí también tenías un hogar, un lugar donde siempre pudieras sentirte querida, acogida y en familia.</p>
+<p>Y yo tuve el privilegio de ser el primer hombre que conoció a tus padres, de acercarme a tu mundo y de conocer esa parte de tu historia que no cualquiera tiene la oportunidad de conocer.</p>
+<p>Qué bonito fue descubrir que no solamente estaba enamorándome de una mujer, sino que también estaba encontrando un lugar en su vida.</p>
+<p>Fuimos a la iglesia juntos.</p>
+<p>Y cada vez que pienso en eso, recuerdo que mis sueños contigo nunca fueron solamente materiales. Claro que quiero viajar contigo, conocer nuevos países, conseguir éxitos, tener estabilidad económica, ahorrar para nuestra casa y construir un patrimonio.</p>
+<p>Pero también quiero que nunca nos falte Dios.</p>
+<p>Quiero que nuestros hijos crezcan sabiendo que existe un Dios al que podemos acudir cuando la vida se vuelve difícil. Quiero una niña y un niño, quiero escuchar sus risas por nuestra casa, quiero verlos crecer y descubrir en ellos un poquito de cada uno de nosotros.</p>
+<p>Quiero viajar contigo por el mundo y regresar siempre al mismo hogar.</p>
+<p>Quiero verte cumplir tus sueños y que tú me veas cumplir los míos.</p>
+<p>Quiero que algún día miremos hacia atrás y podamos decir: «Mira todo lo que conseguimos, amor. Y pensar que un día solamente éramos dos personas conversando por TikTok».</p>
+<p>Pero nuestra historia no solamente está hecha de cumpleaños, regalos, canciones y besos.</p>
+<p>También está hecha de esos días en los que la vida nos puso a prueba.</p>
+<p>Recuerdo cuando mi carro se malogró y estuviste conmigo. Cuando tuve que acompañarte al hospital porque te encontrabas mal. Cuando nos tocó preocuparnos, resolver problemas y sostenernos mutuamente.</p>
+<p>Recuerdo cuando luchábamos por nuestras oportunidades laborales, cuando celebramos que ingresaste a trabajar al banco y cuando yo también conseguí una oportunidad laboral que representaba un paso importante para mi futuro.</p>
+<p>Qué bonito fue verte avanzar.</p>
+<p>Qué bonito fue saber que no solamente compartíamos momentos de diversión, sino también sacrificios, preocupaciones, metas y sueños.</p>
+<p>Y cuando alguna vez sentiste que no podías más, cuando pensaste que quizás era mejor estar sola, yo intenté mostrarte que no tenías que cargar con todo tú sola.</p>
+<p>Siempre quise que entendieras que una relación no significa que nunca tendremos problemas. Significa que, cuando aparezcan, podamos recordar que estamos en el mismo equipo.</p>
+<p>Yo quería ser esa mano firme a la que pudieras sujetarte cuando sintieras que el mundo te estaba tumbando.</p>
+<p>No porque seas débil, sino porque incluso las personas más fuertes merecen tener dónde descansar.</p>
+<p>Y si algo he querido desde que llegaste a mi vida, es que nunca tengas que preguntarte si tienes a alguien a tu lado.</p>
+<p>Porque yo quería estar.</p>
+<p>En tus días buenos, en tus días malos, en tus berrinches, en tus logros, en tus miedos, en tus silencios y en todas esas versiones de ti que quizás todavía no conoces.</p>
+<p>Pero hoy también quiero hablarte de algo que me duele.</p>
+<p>A veces dos personas que se aman pueden terminar haciéndose sentir solas, no porque hayan dejado de quererse, sino porque, en medio de sus emociones, dejan de escucharse.</p>
+<p>Ayer yo sentí que no estabas considerando lo que sentía mientras te esperaba.</p>
+<p>Y tú sentiste que no estuve para ti cuando más me necesitabas.</p>
+<p>Qué triste, ¿verdad?</p>
+<p>Dos personas que han querido cuidarse tanto, terminando una noche sintiendo que la otra no estaba ahí.</p>
+<p>Quizás me ganó el orgullo. Quizás te ganó la frustración. Quizás ambos esperamos que el otro entendiera algo que nunca supimos expresar correctamente.</p>
+<p>Y quiero pedirte perdón por mi manera de reaccionar.</p>
+<p>No quiero que mis emociones se conviertan en una razón para hacerte sentir abandonada. No quiero que una discusión te haga dudar de cuánto me importas.</p>
+<p>Pero tampoco quiero que olvidemos que ambos tenemos un corazón que merece ser cuidado.</p>
+<p>No te escribo esto para recordarte mis esfuerzos, para cobrarte los regalos, los momentos ni las cosas que hice por ti.</p>
+<p>Te lo escribo porque cada uno de esos recuerdos tiene un pedacito de mi corazón.</p>
+<p>Y porque todavía hay tantas cosas que quisiera vivir contigo.</p>
+<p>Todavía quiero conocer nuevos países de tu mano.</p>
+<p>Todavía quiero ahorrar contigo para nuestra casa.</p>
+<p>Todavía quiero verte con nuestro bebé en brazos.</p>
+<p>Todavía quiero llevarte flores sin que sea una fecha especial.</p>
+<p>Todavía quiero escucharte cantar, verte sonreír, renegar por tus caprichos y quedarme mirándote cuando no te des cuenta.</p>
+<p>Todavía quiero que <em>Wonderwall</em> sea nuestra canción.</p>
+<p>Todavía quiero arrodillarme algún día delante de Dios y agradecerle por haberme permitido construir una familia contigo.</p>
+<p>No sé qué nos depara el futuro, Shariz Jared.</p>
+<p>No puedo prometerte que nunca volveremos a discutir, que nunca nos equivocaremos o que todos los días serán perfectos.</p>
+<p>Pero sí puedo decirte que mi intención nunca fue amarte solamente cuando todo fuera bonito.</p>
+<p>Yo quería amarte también cuando la vida se pusiera difícil.</p>
+<p>Quería aprender a escucharte mejor, comprenderte mejor y construir contigo una relación en la que ninguno tuviera que sentirse solo.</p>
+<p>Y si algún día la vida nos permite mirar hacia atrás desde nuestro hogar, con nuestros hijos jugando cerca y nuestras fotografías llenando las paredes, quisiera encontrar esta página y mostrarte dónde comenzó todo.</p>
+<p>Mostrarte aquella pregunta de TikTok.</p>
+<p>Recordarte aquel 25 de diciembre.</p>
+<p>Volver a escuchar nuestra canción.</p>
+<p>Y decirte que, entre millones de personas, tuve la fortuna de encontrarte.</p>
+<p><strong>Mi Shariz, yo no quería ser una página bonita en tu historia. Quería ser el hombre con quien escribieras todas las que todavía faltan.</strong></p>
+<p>Si alguna vez dudas de lo que significaste para mí, vuelve aquí.</p>
+<p>Si alguna vez olvidas cómo te miraba, vuelve aquí.</p>
+<p>Si alguna vez la vida nos hace olvidar lo bonito que fue encontrarnos, vuelve aquí.</p>
+<p>Porque antes de cualquier discusión, antes de cualquier orgullo y antes de cualquier herida, existieron dos personas que se eligieron, que se besaron por primera vez y que comenzaron a soñar con una vida juntos.</p>
+<p>Y yo todavía miro ese futuro con amor.</p>
+<p>Con amor del bueno, del que quiere construir, del que quiere cuidar, del que quiere aprender y del que le pide a Dios que bendiga aquello que dos corazones intentan construir.</p>
+<p><strong>Gracias por haber sido mi historia favorita.</strong></p>
+<p>Y si todavía me lo permites...</p>
+<p><strong>Quisiera que sigamos escribiéndola.</strong></p>
+<p>Con todo mi amor,</p>
+<p>Tu Ema. ❤️</p>
+                <div class="cierre-carta">🎀 Te amo con todo mi corazón, Shariz ♥</div>
+            </article>
+        </section>
+
+        <div class="musica-box">
+            <div class="musica-info">
+                🎵 <strong>Wonderwall - Oasis</strong>
+            </div>
+            <button id="btn-musica" class="btn-musica" type="button">
+                ▶ Reproducir
+            </button>
+            <audio id="audio-fondo" loop autoplay preload="auto">
+                <source src="wonderwall.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <footer>
+            <div>Hecho con cariño, moñitos y sinceridad para ti 🎀 ♥</div>
+            <button class="btn-arriba" type="button" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+                Volver arriba
+            </button>
+        </footer>
+    </div>
+
+    <script>
+        function cambiarPestana(nombre, boton) {
+            document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+            document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+            document.getElementById("tab-" + nombre).classList.add("active");
+            boton.classList.add("active");
+        }
+
+        function abrirCartaDesdeAbajo() {
+            const botones = document.querySelectorAll(".tab-btn");
+            cambiarPestana("carta", botones[1]);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        function soltarCorazon(x, y) {
+            const simbolos = ["♥", "🎀", "♡", "✧"];
+            const el = document.createElement("span");
+            el.className = "corazon-toque";
+            el.textContent = simbolos[Math.floor(Math.random() * simbolos.length)];
+            el.style.left = x + "px";
+            el.style.top = y + "px";
+            document.body.appendChild(el);
+            setTimeout(() => el.remove(), 950);
+        }
+
+        document.addEventListener("click", (e) => {
+            soltarCorazon(e.clientX, e.clientY);
+        });
+
+        document.addEventListener("touchstart", (e) => {
+            if (e.touches && e.touches[0]) {
+                soltarCorazon(e.touches[0].clientX, e.touches[0].clientY);
+            }
+        }, { passive: true });
+
+        const btn = document.getElementById("btn-musica");
+        const audio = document.getElementById("audio-fondo");
+
+        function intentarReproducir() {
+            audio.play().then(() => {
+                btn.textContent = "⏸ Pausar";
+            }).catch(() => {
+                const desbloquear = () => {
+                    audio.play().then(() => {
+                        btn.textContent = "⏸ Pausar";
+                    }).catch(() => {});
+                    document.removeEventListener("click", desbloquear);
+                    document.removeEventListener("touchstart", desbloquear);
+                };
+                document.addEventListener("click", desbloquear);
+                document.addEventListener("touchstart", desbloquear);
+            });
+        }
+
+        window.addEventListener("load", intentarReproducir);
+
+        btn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            if (audio.paused) {
+                audio.play().then(() => {
+                    btn.textContent = "⏸ Pausar";
+                });
+            } else {
+                audio.pause();
+                btn.textContent = "▶ Reproducir";
+            }
+        });
+    </script>
+</body>
+</html>
