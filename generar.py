@@ -8,7 +8,7 @@ titulo_principal = "Nuestra Historia"
 subtitulo = "A ti, mi Shariz Jared. Si algún día olvidas cuánto te amé, vuelve a leer nuestra historia."
 archivo_cancion = "wonderwall.mp3"
 nombre_cancion = "Wonderwall - Oasis"
-carpeta_media = "recuerdos"
+carpeta_media = ""
 
 detalles_amor = [
     "Eres mi pensamiento favorito 🎀 ♥",
