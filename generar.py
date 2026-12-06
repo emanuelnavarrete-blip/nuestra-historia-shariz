@@ -8,7 +8,10 @@ titulo_principal = "Nuestra Historia"
 subtitulo = "A ti, mi Shariz Jared. Si algún día olvidas cuánto te amé, vuelve a leer nuestra historia."
 archivo_cancion = "wonderwall.mp3"
 nombre_cancion = "Wonderwall - Oasis"
-carpeta_media = ""
+
+# Usa "." si las fotos/videos están sueltos en la misma carpeta que index.html (como en tu GitHub),
+# o usa "recuerdos" si están dentro de la carpeta recuerdos.
+carpeta_media = "."
 
 detalles_amor = [
     "Eres mi pensamiento favorito 🎀 ♥",
@@ -228,14 +231,17 @@ poema_html = formatear_poema(poema_texto)
 extensiones_foto = (".jpg", ".jpeg", ".png", ".webp", ".gif")
 extensiones_video = (".mp4", ".mov", ".webm", ".m4v")
 
+carpeta_lectura = "." if not carpeta_media else carpeta_media
 hashes_vistos = set()
 fotos_unicas = []
 videos_unicos = []
 duplicados_omitidos = 0
 
-if os.path.exists(carpeta_media):
-    for nombre_archivo in sorted(os.listdir(carpeta_media), key=str.lower):
-        ruta_completa = os.path.join(carpeta_media, nombre_archivo)
+if os.path.exists(carpeta_lectura):
+    for nombre_archivo in sorted(os.listdir(carpeta_lectura), key=str.lower):
+        if nombre_archivo.lower() == "index.html":
+            continue
+        ruta_completa = os.path.join(carpeta_lectura, nombre_archivo)
         if not os.path.isfile(ruta_completa):
             continue
         ext = os.path.splitext(nombre_archivo)[1].lower()
@@ -248,7 +254,11 @@ if os.path.exists(carpeta_media):
             continue
         hashes_vistos.add(huella)
 
-        ruta_relativa = f"{carpeta_media}/{nombre_archivo}"
+        ruta_relativa = (
+            nombre_archivo
+            if carpeta_lectura == "."
+            else f"{carpeta_lectura.strip('/')}/{nombre_archivo}"
+        )
         if ext in extensiones_foto:
             fotos_unicas.append(("foto", ruta_relativa, nombre_archivo))
         else:
@@ -291,7 +301,7 @@ for i, (tipo, ruta, _) in enumerate(archivos_media, start=1):
 if not tarjetas_html:
     tarjetas_html = """
     <div class="card">
-        <p class="mensaje-vacio">🎀 Pon tus fotos y videos dentro de la carpeta <strong>recuerdos</strong> y vuelve a ejecutar el script.</p>
+        <p class="mensaje-vacio">🎀 Pon tus fotos y videos en la carpeta del proyecto y vuelve a ejecutar el script.</p>
     </div>
     """
 
